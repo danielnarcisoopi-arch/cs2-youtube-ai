@@ -962,5 +962,19 @@
     "status": "published",
     "title": "Glock-18 Skin Battle: Both Under $5.00",
     "youtube_video_id": "3FsXNcs4IcM"
+  },
+  {
+    "format": "loadout",
+    "fingerprint": "689eba40db9398e72f9a",
+    "skins": [
+      "AK-47 | Crossfade",
+      "M4A1-S | Mud-Spec",
+      "USP-S | Royal Blue"
+    ],
+    "hook": "Would you equip this loadout?",
+    "captured_at": "2026-11-29T00:22:06.903636+00:00",
+    "status": "published",
+    "title": "Would You Equip This $10.33 CS2 Loadout?",
+    "youtube_video_id": "h10CImzH8xk"
   }
 ]
