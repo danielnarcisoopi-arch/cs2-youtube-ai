@@ -1003,5 +1003,19 @@
     "status": "published",
     "title": "MAC-10: Budget Finish vs Premium Price",
     "youtube_video_id": "okArSChx830"
+  },
+  {
+    "format": "watchlist",
+    "fingerprint": "567da27304139bb52c86",
+    "skins": [
+      "M4A4 | Falak",
+      "M4A4 | Mainframe",
+      "MAC-10 | Amber Fade"
+    ],
+    "hook": "Which skin makes your shortlist?",
+    "captured_at": "2026-11-30T23:15:33.280736+00:00",
+    "status": "published",
+    "title": "3 CS2 Skins Under $20.00 to Compare",
+    "youtube_video_id": "SCQZRoTmK08"
   }
 ]
