@@ -990,5 +990,18 @@
     "status": "published",
     "title": "3 MAC-10 Skins Under $5.00 \u2014 Which Wins?",
     "youtube_video_id": "YFhWnDMdCZE"
+  },
+  {
+    "format": "premium_budget",
+    "fingerprint": "e16c1ebaedd22056666f",
+    "skins": [
+      "MAC-10 | Copper Borre",
+      "MAC-10 | Curse"
+    ],
+    "hook": "Here is a budget option next to a premium one. Which would you keep?",
+    "captured_at": "2026-11-30T01:13:27.888484+00:00",
+    "status": "published",
+    "title": "MAC-10: Budget Finish vs Premium Price",
+    "youtube_video_id": "okArSChx830"
   }
 ]
