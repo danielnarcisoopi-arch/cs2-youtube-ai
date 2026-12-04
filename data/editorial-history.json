@@ -1043,5 +1043,18 @@
     "status": "published",
     "title": "Desert Eagle | Bronze Deco: Is the Higher Asking Price Worth It?",
     "youtube_video_id": "CLgdbEane4M"
+  },
+  {
+    "format": "duel",
+    "fingerprint": "d7e12c283f5f35be38d3",
+    "skins": [
+      "Glock-18 | Death Rattle",
+      "Glock-18 | Moonrise"
+    ],
+    "hook": "Two skins enter your shortlist. Only one gets the loadout slot.",
+    "captured_at": "2026-12-04T08:43:51.566869+00:00",
+    "status": "published",
+    "title": "Glock-18 Skin Battle: Both Under $10.00",
+    "youtube_video_id": "5ElMVvBwwjE"
   }
 ]
