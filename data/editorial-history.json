@@ -1084,5 +1084,18 @@
     "status": "published",
     "title": "3 M4A4 Skins Under $5.00 \u2014 Which Wins?",
     "youtube_video_id": "jAEZ4dXzKkk"
+  },
+  {
+    "format": "premium_budget",
+    "fingerprint": "3e52e1d335d9d1611924",
+    "skins": [
+      "AWP | Capillary",
+      "AWP | Lightning Strike"
+    ],
+    "hook": "Would you keep the affordable finish and spend the difference elsewhere?",
+    "captured_at": "2026-12-05T18:43:22.860092+00:00",
+    "status": "published",
+    "title": "AWP: Budget Finish vs Premium Price",
+    "youtube_video_id": "9sPyTB20sHM"
   }
 ]
