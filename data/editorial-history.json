@@ -1070,5 +1070,19 @@
     "status": "published",
     "title": "Would You Equip This $9.50 CS2 Loadout?",
     "youtube_video_id": "jZ-RiI8UMb4"
+  },
+  {
+    "format": "budget",
+    "fingerprint": "4860596f44dabbe183b7",
+    "skins": [
+      "M4A4 | Evil Daimyo",
+      "M4A4 | Faded Zebra",
+      "M4A4 | Poly Mag"
+    ],
+    "hook": "Which budget finish wins?",
+    "captured_at": "2026-12-05T01:40:02.454957+00:00",
+    "status": "published",
+    "title": "3 M4A4 Skins Under $5.00 \u2014 Which Wins?",
+    "youtube_video_id": "jAEZ4dXzKkk"
   }
 ]
