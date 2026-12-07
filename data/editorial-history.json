@@ -1137,5 +1137,18 @@
     "status": "published",
     "title": "M4A4 | Turbine: Is the Higher Asking Price Worth It?",
     "youtube_video_id": "UnT_8kPSaY8"
+  },
+  {
+    "format": "duel",
+    "fingerprint": "15adc980f777600b503c",
+    "skins": [
+      "Glock-18 | Ramese's Reach",
+      "Glock-18 | Sacrifice"
+    ],
+    "hook": "One weapon slot, two choices. Which side are you taking today?",
+    "captured_at": "2026-12-07T23:43:30.002075+00:00",
+    "status": "published",
+    "title": "Glock-18 Skin Battle: Both Under $20.00",
+    "youtube_video_id": "PEXUIZpXpUo"
   }
 ]
