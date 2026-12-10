@@ -1164,5 +1164,19 @@
     "status": "published",
     "title": "Would You Equip This $11.23 CS2 Loadout?",
     "youtube_video_id": "wvapHkG8KY4"
+  },
+  {
+    "format": "budget",
+    "fingerprint": "df0cf3dd8ca57f5acbe1",
+    "skins": [
+      "M4A4 | Dark Blossom",
+      "M4A4 | Etch Lord",
+      "M4A4 | Zubastick"
+    ],
+    "hook": "Which budget finish wins?",
+    "captured_at": "2026-12-10T00:44:24.078163+00:00",
+    "status": "published",
+    "title": "3 M4A4 Skins Under $10.00 \u2014 Which Wins?",
+    "youtube_video_id": "Igk1zGChuEI"
   }
 ]
