@@ -1178,5 +1178,18 @@
     "status": "published",
     "title": "3 M4A4 Skins Under $10.00 \u2014 Which Wins?",
     "youtube_video_id": "Igk1zGChuEI"
+  },
+  {
+    "format": "premium_budget",
+    "fingerprint": "b460eba3e37ff150756a",
+    "skins": [
+      "Desert Eagle | Directive",
+      "Desert Eagle | Hypnotic"
+    ],
+    "hook": "Budget finish or premium price? Choose the look before checking the gap.",
+    "captured_at": "2026-12-11T03:12:16.752707+00:00",
+    "status": "published",
+    "title": "Desert Eagle: Budget Finish vs Premium Price",
+    "youtube_video_id": "VgbDcNq0shA"
   }
 ]
