@@ -1191,5 +1191,19 @@
     "status": "published",
     "title": "Desert Eagle: Budget Finish vs Premium Price",
     "youtube_video_id": "VgbDcNq0shA"
+  },
+  {
+    "format": "watchlist",
+    "fingerprint": "170bec51694c5c1f4e1c",
+    "skins": [
+      "Glock-18 | Vogue",
+      "M4A1-S | Control Panel",
+      "MAC-10 | Silver"
+    ],
+    "hook": "Which skin makes your shortlist?",
+    "captured_at": "2026-12-12T03:09:10.848201+00:00",
+    "status": "published",
+    "title": "3 CS2 Skins Under $20.00 to Compare",
+    "youtube_video_id": "l4YvuIJPKZ0"
   }
 ]
